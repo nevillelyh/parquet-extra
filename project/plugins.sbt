@@ -7,5 +7,5 @@ libraryDependencies += Defaults.sbtPluginExtra(
 addSbtPlugin("com.github.sbt" % "sbt-release" % "1.6.0")
 addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.2")
 addSbtPlugin("org.scalameta" % "sbt-scalafmt" % "2.6.2")
-addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.4")
+addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.5")
 libraryDependencies += "org.apache.avro" % "avro-compiler" % "1.12.2"
